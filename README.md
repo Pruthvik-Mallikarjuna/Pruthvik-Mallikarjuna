@@ -10,13 +10,13 @@ I'm completing my M.Sc. in Aerospace Engineering at TU Munich. Alongside my stud
 
 ## 🛠️ Tech Stack
 
+![FlightStream](https://img.shields.io/badge/FlightStream-1F4E79?style=for-the-badge)
+![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-FFB71B?style=for-the-badge)
+![SPHinXsys](https://img.shields.io/badge/SPHinXsys_(SPH)-2E8B57?style=for-the-badge)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SYCL](https://img.shields.io/badge/SYCL_(GPU)-555555?style=for-the-badge)
-![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-FFB71B?style=for-the-badge)
-![FlightStream](https://img.shields.io/badge/FlightStream-1F4E79?style=for-the-badge)
-![SPHinXsys](https://img.shields.io/badge/SPHinXsys_(SPH)-2E8B57?style=for-the-badge)
 ![ParaView](https://img.shields.io/badge/ParaView-4B8BBE?style=for-the-badge)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge)
 
